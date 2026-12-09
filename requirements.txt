@@ -1,0 +1,3 @@
+opencv-python>=4.11
+numpy
+ultralytics>=8.4

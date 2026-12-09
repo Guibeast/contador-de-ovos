@@ -1,0 +1,13 @@
+# vídeos, imagens e rótulos são da granja: nunca versionar
+*.mp4
+*.mov
+*.png
+*.jpg
+*.pt
+dataset/
+verdade/
+frames/
+estudio/
+runs/
+_arquivo_v1/
+__pycache__/
